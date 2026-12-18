@@ -1,13 +1,13 @@
-# 「플레이어의 다음 수」 이미지 제작 명세서 (v1.2)
+# 「플레이어의 다음 수」 이미지 제작 명세서 (v1.3)
 
 | 항목 | 내용 |
 |---|---|
-| 페이지 | markov_player.html v1.2 (시리즈 번호 미정) |
+| 페이지 | markov_player.html v1.3 (시리즈 번호 미정, 흰 배경. 행렬·⑥ 단계는 새 그림 없이 팩 표정만 씀) |
 | 모드 / 주 앵커 | 교과서 / D 생활·현장: 연구실 안 게임 코너 |
 | 시즌 | 기본 |
 | 캐릭터 팩 | 캐릭터 팩 1.3 (fruitfly-lab-expressions @ 5269662). 주판봇 v2 그림 |
 | 대결 | "기억은 깊을수록 좋을까?" (기록 150개, 2차 vs 3차) → 결과 F, 차이 0.077 (7.7%p) |
-| 새로 그릴 그림 | P1 2장 · P2 4장 · P3 1장 → **모두 받음 (2026-11-07)**, 페이지 v1.2에 반영 |
+| 새로 그릴 그림 | P1 2장 · P2 4장 · P3 1장 (모두 장면·배경. 표정은 팩에 다 있음) |
 | 그림이 없을 때 | 페이지는 팩 표정 그림과 캔버스 그림으로 이미 완성 상태 |
 
 ## 1. 그림체와 고정 외형
@@ -15,7 +15,7 @@
 - 고정 외형: 캐릭터 팩 18-4 표 그대로. 키 순서는 박사 ≥ 조수 > 주판봇 > 초파리 (키 비율 1.00 · 0.90 · 0.72 · 0.41)
 - 주판봇은 베이지색 상자형 CRT 몸체, 짙은 초록 화면에 민트 픽셀 눈·입, 주판알이 달린 짧은 안테나, 회색 마디형 팔, 무한궤도 두 개, 소품은 나무 주판이다.
 - **쓰지 않는 것:** 흰 둥근 머리, 노란 눈, 공 모양 안테나, 가슴 표시등, 공중 부유, 금화. 회사 캐릭터 Money-Robo의 특징이므로 참고 이미지로도 올리지 않는다.
-- 이 페이지 장소: 밤의 연구실 한쪽의 게임 코너. 넓은 모니터에 행동 기록이 색 칸(빨강·파랑·초록·분홍)으로 한 줄 이어지고, 책상에 상표 없는 게임 패드, 벽 쪽에 시험관 선반.
+- 이 페이지 장소: 밤의 연구실 한쪽의 게임 코너. 넓은 모니터에 행동 기록이 색 상자(빨강·파랑·초록·분홍)으로 한 줄 이어지고, 책상에 상표 없는 게임 패드, 벽 쪽에 시험관 선반.
 - 장소 영어 묘사: *a gaming corner inside the same night lab world, a wide monitor showing a single row of blank colored square tiles in red, blue, green and magenta like a move history, a generic unbranded game controller on the desk, test tube racks against the wall, purple lab light spilling in from the left*
 - 초파리 생물학 소품(현미경, 사육병, 뇌 점구름)은 넣지 않는다 (D 앵커).
 
@@ -29,13 +29,13 @@
 
 | # | 키 | 판 | 크기 | 상태 | 우선 | 들어가는 곳 | 대신 쓰는 그림 |
 |---|---|---|---|---|---|---|---|
-| 1 | bg_mk ✓ | F | 1920×720 | 새로 | P1 | 히어로 배경 (자리 있음: 왼쪽 글자 쪽은 어둡게 덮음) | CSS 벌집 무늬 |
-| 2 | sc_mk_hero ✓ | E | 1200×800 | 새로 | P1 | 히어로 무대 (자리 있음: 그림이 오면 캔버스 대신 표시) | 캔버스 개략 그림 (팩 표정 4장 합성) |
-| 3 | cut_mk_lv3 ✓ | G | 960×540 | 새로 | P2 | ③칸 컷: 콤보를 읽는 장면 (자리 있음) | ③칸 SVG 상자 그림 |
-| 4 | cut_mk_bayes ✓ | G | 960×540 | 새로 | P2 | ⑤칸 컷: 믿음 고치기 (자리 있음) | 컷 생략 |
-| 5 | sc_mk_outro ✓ | E | 1200×800 | 새로 | P2 | 아웃트로 (자리 있음) | sc_mk_hero |
-| 6 | thumb_mk ✓ | I | 600×400 | 새로 (bg_mk 자르기) | P2 | 목차 카드 | 색 카드 |
-| 7 | og_mk ✓ | K | 1200×630 | 새로 | P3 | 공유 미리보기 | 없음 |
+| 1 | bg_mk | F | 1920×720 | 새로 | P1 | 히어로 배경 (자리 있음: 왼쪽 글자 쪽은 어둡게 덮음) | CSS 벌집 무늬 |
+| 2 | sc_mk_hero | E | 1200×800 | 새로 | P1 | 히어로 무대 (자리 있음: 그림이 오면 캔버스 대신 표시) | 캔버스 개략 그림 (팩 표정 4장 합성) |
+| 3 | cut_mk_lv3 | G | 960×540 | 새로 | P2 | ③ 컷: 콤보를 읽는 장면 (자리 있음) | ③ SVG 상자 그림 |
+| 4 | cut_mk_bayes | G | 960×540 | 새로 | P2 | ⑤ 컷: 믿음 고치기 (자리 있음) | 컷 생략 |
+| 5 | sc_mk_outro | E | 1200×800 | 새로 | P2 | 아웃트로 (자리 있음) | sc_mk_hero |
+| 6 | thumb_mk | I | 600×400 | 새로 (bg_mk 자르기) | P2 | 목차 카드 | 색 카드 |
+| 7 | og_mk | K | 1200×630 | 새로 | P3 | 공유 미리보기 | 없음 |
 | — | 표정 17키 | A~D | 96 | **팩에 있음** | — | 아래 표 | 기본 표정 → 픽셀 지도 |
 
 **팩에서 가져다 쓴 표정 (17키, 그림 19장, 89.9 KB)**
@@ -68,9 +68,9 @@ no text, no letters, no numbers, no logos, no weapons, no cigarettes, no alcohol
 |---|---|
 | 판 · 크기 | F · 1920×720 |
 | 구도 | 왼쪽 45%는 어두운 벽과 바닥만, 오른쪽에 모니터·책상·시험관 선반. 인물 없음 |
-| 소품 | 색 칸이 한 줄로 이어진 모니터, 상표 없는 게임 패드, 시험관 선반 (글자 없음) |
+| 소품 | 색 상자가 한 줄로 이어진 모니터, 상표 없는 게임 패드, 시험관 선반 (글자 없음) |
 | 빛·분위기 | 남보라 어둠, 모니터의 청록·분홍 빛이 책상에 번짐 |
-| 대체 글 (alt) | 색 칸 기록이 떠 있는 모니터가 놓인 밤의 연구실 게임 코너 |
+| 대체 글 (alt) | 색 상자 기록이 떠 있는 모니터가 놓인 밤의 연구실 게임 코너 |
 
 ```
 {공통 문장}, wide 8:3 background, left side simple and calm for title text, details on the right, a gaming corner inside the same night lab world, a wide monitor showing a single row of blank colored square tiles in red, blue, green and magenta like a move history, a generic unbranded game controller on the desk, test tube racks against the wall, purple lab light spilling in from the left, no characters, {공통 금지}
@@ -80,10 +80,10 @@ no text, no letters, no numbers, no logos, no weapons, no cigarettes, no alcohol
 | 항목 | 내용 |
 |---|---|
 | 판 · 크기 | E · 1200×800 |
-| 구도 | 가운데 뒤 모니터(색 칸 줄, 마지막 칸 하나만 빈 상자로 빛남). 왼쪽 초파리가 오른쪽을 보며 가리킴, 오른쪽 주판봇이 왼쪽을 보며 주판알을 들어 보임, 박사는 가운데 뒤에서 턱에 손, 조수는 오른쪽 옆에서 검지를 세움. 중요한 것은 위쪽 62% 안 |
+| 구도 | 가운데 뒤 모니터(색 상자 줄, 마지막 상자 하나만 빈 상자로 빛남). 왼쪽 초파리가 오른쪽을 보며 가리킴, 오른쪽 주판봇이 왼쪽을 보며 주판알을 들어 보임, 박사는 가운데 뒤에서 턱에 손, 조수는 오른쪽 옆에서 검지를 세움. 중요한 것은 위쪽 62% 안 |
 | 표정·몸짓 | fly_point, robo_coin, doc_think, asst_report |
 | 피할 것 | 승패 암시, 글자, Money-Robo 특징 |
-| 대체 글 (alt) | 네 캐릭터가 모니터의 행동 기록 줄과 비어 있는 다음 칸을 바라보는 연구실 장면 |
+| 대체 글 (alt) | 네 캐릭터가 모니터의 행동 기록 줄과 비어 있는 다음 자리를 바라보는 연구실 장면 |
 
 ```
 {공통 문장}, 3:2 landscape scene, medium brightness, a gaming corner inside the same night lab world with a wide monitor at the back center showing a row of blank colored square tiles in red, blue, green and magenta ending in one empty glowing square, chibi scientist, thin teal rectangular glasses, spiky black hair with one white streak, small ponytail at the back, white lab coat over black vest and tie, standing at the back center with a hand on his chin, anthropomorphic fruit fly researcher, black body, big red compound eyes, blue helmet with a gold stripe and pink and blue cables, white lab coat over a black vest, black gloves, transparent wings, on the left looking right and pointing with one eye narrowed, boxy beige retro CRT-monitor robot, dark green screen face with mint pixel eyes and mouth, short antenna topped with a red-brown abacus bead, gray segmented arms, two small tank treads, holding a wooden abacus, on the right looking left with a sly grin holding up one shiny abacus bead, girl researcher, long pink hair with two round buns and a navy streak, blue eyes, white lab coat over lavender hoodie, jeans, at the right side raising one index finger, height order scientist ≥ girl > robot > fruit fly, nobody looks like they are winning, {공통 금지}
@@ -93,18 +93,18 @@ no text, no letters, no numbers, no logos, no weapons, no cigarettes, no alcohol
 | 항목 | 내용 |
 |---|---|
 | 판 · 크기 | G · 960×540 |
-| 구도 | 왼쪽 조수가 모니터를 가리킴. 모니터에 파랑 칸과 빨강 칸 두 개가 하나의 둥근 테두리로 묶여 있고, 화살표가 분홍 칸 하나로 이어짐 |
+| 구도 | 왼쪽 조수가 모니터를 가리킴. 모니터에 파랑 상자와 빨강 상자 두 개가 하나의 둥근 테두리로 묶여 있고, 화살표가 분홍 상자 하나로 이어짐 |
 | 대체 글 (alt) | 조수가 두 행동을 하나로 묶은 상자가 다음 행동으로 이어지는 화면을 가리키는 장면 |
 
 ```
 {공통 문장}, 16:9 illustration panel, girl researcher, long pink hair with two round buns and a navy streak, blue eyes, white lab coat over lavender hoodie, jeans, on the left with a firm look pointing at a monitor, the monitor shows a blue square and a red square enclosed together by one rounded green glowing outline, with an arrow leading to a single magenta square, {공통 금지}
 ```
 
-### 3-4. `cut_mk_bayes` — 한 수마다 믿음 고치기 (⑤칸)
+### 3-4. `cut_mk_bayes` — 한 수마다 믿음 고치기 (⑤)
 | 항목 | 내용 |
 |---|---|
 | 판 · 크기 | G · 960×540 |
-| 구도 | 가운데 주판봇이 주판알을 튕기며 계산. 옆 모니터에 색 칸이 하나씩 늘어나고, 그 아래 막대 두 개(분홍·남색)의 길이가 한쪽으로 기울어 가는 모습. 오른쪽 위 초파리가 팔짱 끼고 지켜봄 |
+| 구도 | 가운데 주판봇이 주판알을 튕기며 계산. 옆 모니터에 색 상자가 하나씩 늘어나고, 그 아래 막대 두 개(분홍·남색)의 길이가 한쪽으로 기울어 가는 모습. 오른쪽 위 초파리가 팔짱 끼고 지켜봄 |
 | 표정·몸짓 | robo_calc 계열 (집중한 눈, 주판알을 튕김), fly_arms 계열 |
 | 피할 것 | 글자, 숫자, 퍼센트 기호, 돈·지폐 그림 |
 | 대체 글 (alt) | 주판봇이 주판을 튕기며 관측한 행동에 따라 두 막대의 길이가 바뀌는 화면을 보는 장면 |
@@ -127,7 +127,7 @@ no text, no letters, no numbers, no logos, no weapons, no cigarettes, no alcohol
 ```
 
 ### 3-6. `thumb_mk` — 목차 카드
-bg_mk를 3:2(600×400)로 잘라 모니터와 색 칸 줄이 가운데 오게 한다. 대체 글: "색 칸 기록이 떠 있는 게임 코너 모니터".
+bg_mk를 3:2(600×400)로 잘라 모니터와 색 상자 줄이 가운데 오게 한다. 대체 글: "색 상자 기록이 떠 있는 게임 코너 모니터".
 
 ### 3-7. `og_mk` — 공유 미리보기 (P3)
 sc_mk_hero를 1200×630으로 잘라 모니터와 초파리·주판봇이 함께 보이게 한다. 글자는 넣지 않는다. 대체 글: "모니터의 행동 기록을 바라보는 초파리 연구원과 주판봇".
@@ -164,13 +164,13 @@ sc_mk_hero를 1200×630으로 잘라 모니터와 초파리·주판봇이 함께
   "characterPack": {"version": "1.3", "commit": "5269662", "keys": ["doc_think","doc_front","doc_magic","doc_judge","asst_smile","asst_firm","asst_report","asst_spark","fly_point","fly_clip","fly_arms","fly_magnify","robo_coin","robo_smile","robo_wow","robo_sigh","robo_calc"]},
   "duel": {"result": "F", "gap": 0.077},
   "images": [
-    {"key":"bg_mk","plate":"F","size":[1920,720],"status":"received","priority":"P1","slot":"hero-bg","fallback":"css","alt":"색 칸 기록이 떠 있는 모니터가 놓인 밤의 연구실 게임 코너"},
-    {"key":"sc_mk_hero","plate":"E","size":[1200,800],"status":"received","priority":"P1","slot":"hero-stage","fallback":"canvas","alt":"네 캐릭터가 모니터의 행동 기록 줄과 비어 있는 다음 칸을 바라보는 연구실 장면"},
-    {"key":"cut_mk_lv3","plate":"G","size":[960,540],"status":"received","priority":"P2","slot":"lv3","fallback":"svg","alt":"조수가 두 행동을 하나로 묶은 상자가 다음 행동으로 이어지는 화면을 가리키는 장면"},
-    {"key":"cut_mk_bayes","plate":"G","size":[960,540],"status":"received","priority":"P2","slot":"bayes","fallback":"none","alt":"주판봇이 주판을 튕기며 관측한 행동에 따라 두 막대의 길이가 바뀌는 화면을 보는 장면"},
-    {"key":"sc_mk_outro","plate":"E","size":[1200,800],"status":"received","priority":"P2","slot":"outro","fallback":"sc_mk_hero","alt":"대결이 끝난 뒤 팔짱 낀 초파리 연구원과 식은땀 흘리는 주판봇, 엄지를 세운 박사와 웃는 조수"},
-    {"key":"thumb_mk","plate":"I","size":[600,400],"status":"received","priority":"P2","slot":"index-card","fallback":"color-card","alt":"색 칸 기록이 떠 있는 게임 코너 모니터"},
-    {"key":"og_mk","plate":"K","size":[1200,630],"status":"received","priority":"P3","slot":"og","fallback":"none","alt":"모니터의 행동 기록을 바라보는 초파리 연구원과 주판봇"}
+    {"key":"bg_mk","plate":"F","size":[1920,720],"status":"new","priority":"P1","slot":"hero-bg","fallback":"css","alt":"색 상자 기록이 떠 있는 모니터가 놓인 밤의 연구실 게임 코너"},
+    {"key":"sc_mk_hero","plate":"E","size":[1200,800],"status":"new","priority":"P1","slot":"hero-stage","fallback":"canvas","alt":"네 캐릭터가 모니터의 행동 기록 줄과 비어 있는 다음 자리를 바라보는 연구실 장면"},
+    {"key":"cut_mk_lv3","plate":"G","size":[960,540],"status":"new","priority":"P2","slot":"lv3","fallback":"svg","alt":"조수가 두 행동을 하나로 묶은 상자가 다음 행동으로 이어지는 화면을 가리키는 장면"},
+    {"key":"cut_mk_bayes","plate":"G","size":[960,540],"status":"new","priority":"P2","slot":"bayes","fallback":"none","alt":"주판봇이 주판을 튕기며 관측한 행동에 따라 두 막대의 길이가 바뀌는 화면을 보는 장면"},
+    {"key":"sc_mk_outro","plate":"E","size":[1200,800],"status":"new","priority":"P2","slot":"outro","fallback":"sc_mk_hero","alt":"대결이 끝난 뒤 팔짱 낀 초파리 연구원과 식은땀 흘리는 주판봇, 엄지를 세운 박사와 웃는 조수"},
+    {"key":"thumb_mk","plate":"I","size":[600,400],"status":"new","priority":"P2","slot":"index-card","fallback":"color-card","alt":"색 상자 기록이 떠 있는 게임 코너 모니터"},
+    {"key":"og_mk","plate":"K","size":[1200,630],"status":"new","priority":"P3","slot":"og","fallback":"none","alt":"모니터의 행동 기록을 바라보는 초파리 연구원과 주판봇"}
   ]
 }
 ```
