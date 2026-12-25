@@ -360,7 +360,7 @@ docs/review_log.json        페르소나 검수 기록
 
 ## 出典
 
-1. Markov, A. A. (1906). First paper extending the law of large numbers to dependent variables. (Original title and venue: to be confirmed)
+1. Markov, A. A. (1906). 相互に依存する値への大数の法則の拡張に関する最初の論文。（原題・掲載誌は要確認）
 2. Shannon, C. E. (1948). A Mathematical Theory of Communication. *Bell System Technical Journal*.
 3. Brin, S., & Page, L. (1998). The Anatomy of a Large-Scale Hypertextual Web Search Engine. *Computer Networks and ISDN Systems*.
 4. Bayes, T. (1763). An Essay towards solving a Problem in the Doctrine of Chances. *Philosophical Transactions of the Royal Society of London*, 53, 370–418.
@@ -372,7 +372,7 @@ docs/review_log.json        페르소나 검수 기록
 
 > Ahn Sangsun (2026). The player's next move — reading game behavior with a Markov model. AI研究室 解説ダッシュボード, v1.4.
 
-## Characters and copyright
+## キャラクターと著作権
 
 The names, settings, and illustrations of 博士 · 助手（ハル） · ショウジョウバエ研究員 · アバボット (foreign-language edition: AbaBot) belong to the copyright holder **Ahn Sangsun (individual)**, and may not be used without permission. Character illustrations use [fruitfly-lab-expressions](https://github.com/adminmrobo/fruitfly-lab-expressions) Character Pack 1.3 (@5269662); fight-stage motions use the fight 1.4 set (ハル A3・A6・A11, 博士 D3・D7・D11) from the [Motion & Costume Library](https://adminmrobo.github.io/fruitfly-lab-expressions/motions.html) in the same repository.
 
